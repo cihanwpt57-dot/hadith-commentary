@@ -10,6 +10,7 @@
     "folder": "Hadith Commentary/Sharh al-Muwatta/Shaykh Sa'id al-Kamali/Kitab al-Jami"
   },
   "notes": [
+    "Ongoing series (2026-12-12): new lessons are still being uploaded; the playlist had 36 videos, the repo has 33 (34-36 not yet transcribed). Check the playlist for new lessons now and then.",
     "The teacher is Mālikī: his explanations follow the Mālikī school, not the Shāfiʿī one.",
     "Own numbering 001-033 (position in the playlist), separate from the main series in the folder above.",
     "Whisper large-v3, without VAD and without hotwords. Unreviewed machine output.",
@@ -48,7 +49,10 @@
     "30": "Prohibition of fleeing from the plague and predestination",
     "31": "Chapter on What Has Been Said Regarding the Plague: hadith of Sa'd on plague",
     "32": "Book of Jami: chapter on plague and epidemic in Medina",
-    "33": "Book of Jami: chapter on the plague of Medina and returning from it"
+    "33": "Book of Jami: chapter on the plague of Medina and returning from it",
+    "34": "Book of Jami: if everything is written, why are we held to account",
+    "35": "Book of Jami: the prohibition of speculating on divine decree",
+    "36": "Book of Jami: chapter on the prohibition of talking about qadar"
   },
   "topics_label": "Topic (suggested)",
   "youtube_ids": {
@@ -84,6 +88,9 @@
     "30": "JmOAuDRcBug",
     "31": "jGz7N-4fUj4",
     "32": "6UHH81Om84E",
-    "33": "wQkq1xhYbUM"
+    "33": "wQkq1xhYbUM",
+    "34": "6HSB5_RUgXw",
+    "35": "k_VuxrUQW6s",
+    "36": "d2poXiqhPNE"
   }
 }

@@ -13,6 +13,7 @@ Notes on how this series was processed. `protokoll.py` generates the table; the 
 - 2026-11-29 00:55 (local): Whisper on Kaggle (2 x Tesla T4, float16, large-v3, no VAD, no hotwords), run jami-1-33-a: lessons 1-33 imported.
 - 2026-11-29 01:05 (local): int8_float16 second run of lesson 3 (Kaggle, jami-2nd-i8), merged and consolidated; topics and file names, all 33 lessons renamed.
 - 2026-11-29 04:07 (local): Whisper on the local GTX 1070 Ti (large-v3, no VAD): lessons 1-33.
+- 2026-12-13 00:38 (local): Whisper locally (GTX 1070 Ti, int8_float32, large-v3, no VAD), new lessons 34-36 of the ongoing series: all imported.
 
 ## Problems and Findings
 
@@ -26,8 +27,9 @@ Notes on how this series was processed. `protokoll.py` generates the table; the 
 
 - Whisper on **kaggle-t4** (float16): 32 lessons, 2026-11-28 to 2026-11-28, mean runtime 6.2 min
 - Whisper on **kaggle-t4** (int8_float16): 1 lessons, 2026-11-29 to 2026-11-29, mean runtime 9.3 min
+- Whisper on **local** (int8_float32): 3 lessons, 2026-12-12 to 2026-12-12, mean runtime 8.0 min
 - Model large-v3; language setting ar; without VAD; hotwords per lesson 0 to 0
-- `Whisper`: 33 transcripts in the text folder, 33 raw data files in OneDrive (`Transcripts\Whisper\Raw Data`)
+- `Whisper`: 36 transcripts in the text folder, 36 raw data files in OneDrive (`Transcripts\Whisper\Raw Data`)
 - `Whisper (merged)`: 0 transcripts in the text folder, 1 raw data files in OneDrive (`Transcripts\Whisper (merged)\Raw Data`)
 - `Whisper (original)`: 0 transcripts in the text folder, 1 raw data files in OneDrive (`Transcripts\Whisper (original)\Raw Data`)
 - `Whisper (second run)`: 0 transcripts in the text folder, 1 raw data files in OneDrive (`Transcripts\Whisper (second run)\Raw Data`)
@@ -67,4 +69,7 @@ Notes on how this series was processed. `protokoll.py` generates the table; the 
 | 31 | 32 min |  | 2026-11-28 23:49, without VAD, kaggle-t4 | 5.0 min | 3408 | 107 | 0.95 | OK |  |  |
 | 32 | 35 min |  | 2026-11-28 23:33, without VAD, kaggle-t4 | 6.4 min | 3881 | 111 | 0.93 | OK |  |  |
 | 33 | 27 min |  | 2026-11-28 23:53, without VAD, kaggle-t4 | 4.0 min | 2701 | 98 | 0.94 | OK |  |  |
+| 34 | 35 min |  | 2026-12-12 22:47, without VAD | 5.9 min | 3413 | 98 | 0.95 | OK |  |  |
+| 35 | 42 min |  | 2026-12-12 22:56, without VAD | 8.5 min | 4374 | 105 | 0.93 | OK |  |  |
+| 36 | 41 min |  | 2026-12-12 23:05, without VAD | 9.5 min | 3674 | 89 | 0.93 | OK |  |  |
 <!-- TABLE END -->

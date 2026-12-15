@@ -1,25 +1,26 @@
 # Hadith-Kommentare – Transkripte
 
-Kommentare zu Hadith-Sammlungen: automatisch erzeugte Transkripte (überwiegend Whisper large-v3) arabischer und englischer Unterrichtsreihen.
-Übernommen am 11.12.2026 aus einer Proton-Drive-Sammlung („Sirah und Hadith Commentary – Transkripte“).
+Kommentare zu Hadith-Sammlungen: automatisch erzeugte Transkripte (überwiegend Whisper large-v3) von Unterrichtsreihen.
+Übernommen am 11.12.2026 aus einer Proton-Drive-Sammlung („Sirah und Hadith Commentary – Transkripte“), ergänzt am 15.12.2026 („YouTube Transcripts“).
 
 | Reihe | Lehrer | Sprache | Lektionen | Hauptfassung | Playlist |
 |---|---|---|---|---|---|
 | Sharḥ Riyāḍ aṣ-Ṣāliḥīn (Imām an-Nawawī) | Shaykh Muḥammad Saʿīd Ramaḍān al-Būṭī | Arabisch | 1000 | `transcripts/Sharh Riyad as-Salihin/Shaykh Muhammad Sa'id Ramadan al-Buti/Merged/` | https://www.youtube.com/playlist?list=PL01kYZIehH-ootb2tV22DU5pD5Fqa2R57 |
 | Sharḥ Ṣaḥīḥ Muslim (an-Nawawī) | Shaykh Muḥammad Ḥasan Hītū | Arabisch | 215 | `transcripts/Sharh Sahih Muslim/Shaykh Hasan Hitu/Whisper/` | https://www.youtube.com/playlist?list=PLqoA3CjOQafUMI7yyM5WIONwE5U-PeXOZ |
 | Sharḥ al-Muwaṭṭaʾ (Imām Mālik) | Shaykh Saʿīd al-Kamalī | Arabisch | 372 | `transcripts/Sharh al-Muwatta/Shaykh Sa'id al-Kamali/Whisper/` | https://www.youtube.com/playlist?list=PLFkuO76ICjPljROhOWwZ-z9Jzc81KuxFf |
-| Sharḥ al-Muwaṭṭaʾ (Imām Mālik) – Kitab al-Jami | Shaykh Saʿīd al-Kamalī | Arabisch | 33 | `transcripts/Sharh al-Muwatta/Shaykh Sa'id al-Kamali/Kitab al-Jami/Whisper/` | – |
+| Sharḥ al-Muwaṭṭaʾ (Imām Mālik) – Kitab al-Jami | Shaykh Saʿīd al-Kamalī | Arabisch | 36 | `transcripts/Sharh al-Muwatta/Shaykh Sa'id al-Kamali/Kitab al-Jami/Whisper/` | – |
 | al-Arbaʿīn an-Nawawiyya (English commentary) | Shaykh Faraz Rabbani | Englisch | 67 | `transcripts/al-Arba'in an-Nawawiyya/Shaykh Faraz Rabbani/Whisper/` | – |
 | al-Arbaʿīn an-Nawawiyya (English commentary) | Shaykh Hatem al-Haj | Englisch | 42 | `transcripts/al-Arba'in an-Nawawiyya/Shaykh Hatem al-Haj/Whisper/` | https://www.youtube.com/playlist?list=PLERXZaggdbqQ54-aqgpnl_Qa-RVBelkzF |
 | al-Arbaʿīn an-Nawawiyya (English commentary) | Ustadh Masood Yusuf | Englisch | 28 | `transcripts/al-Arba'in an-Nawawiyya/Ustadh Masood Yusuf/Whisper/` | https://www.youtube.com/playlist?list=PL0gwjNqpqS90GwIgYyOqG8KBPItftol1z |
+| Sharh ash-Shama'il al-Muhammadiyya | Shaykh Hassan al-Hindi | Arabisch | 40 | `transcripts/ash-Shama'il al-Muhammadiyya/Shaykh Hassan al-Hindi/Whisper/` | https://www.youtube.com/playlist?list=PLr7X7rIaev6JLEyfpR6BbOuZZ_WRyOkco |
 
 ## Aufbau
 
-- `transcripts/<Werk>/<Lehrer>/<Fassung>/<NNN> - <Thema>.md` – eine Lektion pro Datei, jeder Absatz beginnt mit `[mm:ss]`.
+- `transcripts/<Werk>/<Lehrer>/<Fassung>/<NNN> - <Thema> [Video-ID].md` – eine Lektion pro Datei, jeder Absatz beginnt mit `[mm:ss]`.
 - Fassungen: `Whisper` (Whisper large-v3), `Merged` (aus mehreren Quellen korrigiert; wo vorhanden die beste Fassung),
   `Jais-ASR`, `Gemini`, `Qwen` (Vergleichstranskripte), `Arqadhi` (redigierte Mitschriften von Freiwilligen).
-- `overview.json` (Angaben zur Reihe), `renames.json` (Original-YouTube-Titel mit Video-ID in `[…]`),
-  `Processing Log.md`, `<Fassung>/Raw Data/` (Rohdaten).
+- `overview.json` (Angaben zur Reihe, Themen je Lektion), `renames.json` (falls vorhanden: Original-YouTube-Titel mit
+  Video-ID in `[…]`), `Processing Log.md`, `<Fassung>/Raw Data/` (Rohdaten).
 
 ## Hinweise zu den Reihen
 
@@ -78,3 +79,10 @@ English lesson series (UmranTV, weekly from September 2019): Ustadh Masood Yusuf
 - Lesson number = position in the playlist (29 videos). Video 029 is private (JK-mr_Kp13Y) and one more video is hidden by YouTube, so 28 lessons exist.
 - Whisper large-v3, without VAD and without hotwords, language auto (English lessons with Arabic quotations). Unreviewed machine output.
 - Topics and file names (2026-11-29) are suggestions taken from the Whisper transcripts by scripts/lesson_topics.py (DeepSeek on OpenRouter); read through by Claude, not checked by listening. The YouTube titles are kept in renames.json.
+
+### Sharh ash-Shama'il al-Muhammadiyya – Shaykh Hassan al-Hindi
+
+Arabic (fusha) explanation of ash-Shama'il al-Muhammadiyya of Imam at-Tirmidhi by Shaykh Hassan al-Hindi, chapter by chapter from the Prophet's ﷺ appearance to seeing him in dreams. 40 recordings, about 13.9 hours.
+
+- Not transcribed here: Whisper run by Cihan (github.com/cihanwpt57-dot/shamail-hassan-al-hindi, commit ff3faa8) on Kaggle, 2 x Tesla T4, faster-whisper large-v3, float16, language ar, beam 5, word timestamps, no VAD, condition_on_previous_text off, no prompt or hotwords: the same settings as this repo's own runs. His raw data with word timestamps is in Proton Drive; the transcripts in Whisper/ were written from it with this repo's own writer (2026-12-11). See the Processing Log.
+- File names are the YouTube titles, shortened; topics are translations of those titles, not checked by listening. Unreviewed machine output.
